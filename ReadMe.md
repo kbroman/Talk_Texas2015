@@ -2,7 +2,7 @@
 
 These are slides for a talk that I gave at Texas A&amp;M on 1 Sep 2015.
 
-See them in action [here](https://www.biostat.wisc.edu/~kbroman/presentations/Texas2015).
+See them in action [here](https://kbroman.org/Talk_Texas2015/).
 
 ---
 
